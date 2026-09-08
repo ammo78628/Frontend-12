@@ -1,0 +1,35 @@
+body{
+    background-color: gray;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.arrow{
+    cursor: pointer;
+    height: 100px;
+    width: 100px;
+}
+.left{
+    transform: rotate(-180deg);
+}
+.frame{
+    height: 400px;
+    overflow: hidden;
+}
+.slider{
+    display: flex;
+    transition: all 1s ease;
+}
+.images{
+    height: 400px;
+    width: 1200px;  
+    flex-shrink: 0;
+    object-fit: cover;
+}

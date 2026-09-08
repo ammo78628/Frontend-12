@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class employee{
+            constructor(name){
+                console.log("Employee object created!!!"+name);
+            }
+            info(){
+                console.log("Employee method called!!!");
+            }
+        }
+        class manager extends employee{
+            constructor(emp,k){
+                super(emp);
+                console.log("Manager object created!!!"+k);
+            }
+            info(){
+                console.log("Manager method called!!!");
+            }
+        }
+        // class snmanager extends manager{
+        //     constructor(){
+        //         console.log("Senior Manager object created!!!");
+        //     }
+        //     info(){
+        //         console.log("Senior Manager method called!!!");
+        //     }
+        // }
+        let a =new manager('idiot','boss');
+        </script>
+</body>
+</html>

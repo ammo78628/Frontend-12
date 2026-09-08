@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajax</title>
+    <script src="js/jquery.js"></script>    
+</head>
+<body>
+    <form>
+        <select id="dept"  onchange="str(this.value)">
+            <option value="no">--Select Department--</option>
+            <option value="Frontend">Frontend</option>
+            <option value="Backend">Backend</option>
+            <option value="Cybersecurity">Cybersecurity</option>
+            <option value="Graphics Designing">Graphics Designing</option>
+        </select>
+    </form>
+    <table id="alldata"></table>
+    <script>
+        function str(val) {
+
+            var target = '';
+
+            if (val==='Frontend') {
+                target = 'data1.html';
+            } else if(val==='Backend'){
+                target = 'data2.html';
+            }else if (val==='Cybersecurity') {
+                target = 'data3.html';
+            }else if (val==='Graphics Designing') {
+                target = 'data4.html';
+            }else{
+                target = 'nothing.html';
+            }
+
+            $.ajax({
+                type: 'GET',
+                url: target,
+                success: function (data) {
+                    $('#alldata').html(data);
+                }
+            })
+        }
+    </script>
+</body>
+</html>

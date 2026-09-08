@@ -1,0 +1,82 @@
+body{
+    height: 100vh;
+    background-image: linear-gradient(120deg,indigo,red,indigo);
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+#listMaker{
+    background-color: white;
+    width: 40%;
+    border-radius: 10px;
+    margin-top: 10%;
+    overflow-y: scroll;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+}
+#f1{
+    display: flex;
+    justify-content: center;
+    
+}
+#f1 input{
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    border-right: none;
+    width: 80%;
+    padding: 0%;
+    font-size: 16px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-left: 10px;
+}
+#f1 button{
+    height: 30px;
+    background-color: rgb(13, 165, 38);
+    border: none;
+    padding: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+.dataShower{
+    display: flex;
+    justify-content: center;
+    height: min-content;
+}
+.dataShower div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.dataShower div p{
+    height: 25px;
+    border: none;
+    border: 1px solid black;
+    border-right: none;
+    padding-top: 5px;
+    font-size: 18px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-left: 10px;
+    width: 77%;
+}
+.dataShower div button{
+    height: 32px;
+    background-color: rgb(165, 13, 13);
+    border: none;
+    padding: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
